@@ -1,4 +1,4 @@
-# General info about the 6/14/2018 setup of the server
+_General info about the 6/14/2018 setup of the server_
 
 The server is invoked through the init script which spawns a minecraft user screen session to run the server in. 
 
